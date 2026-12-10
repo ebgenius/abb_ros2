@@ -1,0 +1,821 @@
+{
+  "meshes": {
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.11907249689102173,
+          0.11999999731779099,
+          0.23399999737739563
+        ],
+        "aabb_min": [
+          -0.19265000522136688,
+          -0.11907249689102173,
+          0.0
+        ],
+        "area": 0.31332824336238035,
+        "centroid": [
+          -0.0345073675853737,
+          0.0010634832143455453,
+          0.10954468819894574
+        ],
+        "digest": "26c48ad35854d00d1f8d37be8ad01e95913cdd4acf983cdb9785568183b75bf2",
+        "triangles": 14286
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        8.403170003141105,
+        15.302752359985371,
+        20.684819125767408
+      ],
+      "normals": "smoothed",
+      "sha256": "b908b1d084bbf57ca276620f979459aaf00703da51e7ee52260374a4d3288391",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/base_link.dae",
+      "source_sha256": "d682caecc4cc0e3aceacf5024f7296c5cbe3a2364145b9e094c04c71176e25e0"
+    },
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.13500000536441803,
+          0.1302632987499237,
+          0.08132696151733398
+        ],
+        "aabb_min": [
+          -0.12382110208272934,
+          -0.13330790400505066,
+          -0.1800999939441681
+        ],
+        "area": 0.2888369223349944,
+        "centroid": [
+          -0.0017960562257681252,
+          -4.430680244402447e-05,
+          -0.07504761056509864
+        ],
+        "digest": "2243f2b45a2e335d395e3e99459d95a5659ef12173ff74ede3f73562d15867ba",
+        "triangles": 18160
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.349592721596399,
+        13.95126906842185,
+        19.79497134276827
+      ],
+      "normals": "smoothed",
+      "sha256": "221864107f72d5d6501affc0b477ba7089827d108fe8db70b61ec9230e7a9ac1",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_1.dae",
+      "source_sha256": "00c91ae0aa4b1560f374b915bdc9f4a0714b1ab1a6b91749b92d7c5c20e66aaf"
+    },
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07738547772169113,
+          0.11749999970197678,
+          0.5206539034843445
+        ],
+        "aabb_min": [
+          -0.07800000160932541,
+          -0.11749999970197678,
+          -0.07684463262557983
+        ],
+        "area": 0.36687886266833325,
+        "centroid": [
+          -0.011690179249104512,
+          -0.001362656886514745,
+          0.24777437442180306
+        ],
+        "digest": "9e85c0ac76a64b5c778ed87b66db3f957d04abf76563c432ea72a8c7abd17a18",
+        "triangles": 20103
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.52160554028831,
+        14.958927755305016,
+        20.145545709646196
+      ],
+      "normals": "smoothed",
+      "sha256": "fbd1e99f1c842276425a05c4cb52f03b7cb7620b06aad0926a575fc95954e841",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_2.dae",
+      "source_sha256": "039844fe3c287af3acea490cba381b8b82a3914060fec6c9b81d9ccd20b492eb"
+    },
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.28850001096725464,
+          0.06650000065565109,
+          0.1200999990105629
+        ],
+        "aabb_min": [
+          -0.08071403950452805,
+          -0.05949997156858444,
+          -0.07259713858366013
+        ],
+        "area": 0.2664983670013171,
+        "centroid": [
+          0.11281719019670125,
+          -0.00019507007736015158,
+          0.034615072284375346
+        ],
+        "digest": "8ccf42427ce74980d1e43b12f41748c9a03060a333d0674e9271ef3150c6af0e",
+        "triangles": 10354
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.782006998621377,
+        14.342926553959467,
+        21.329549146616575
+      ],
+      "normals": "smoothed",
+      "sha256": "c924351758ec24e87f8659b28f21a0edaf2b63d4b9ca2d78cd79c5a80df836d1",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_3.dae",
+      "source_sha256": "4897fc9a07fc7b2993395f23297aaaaad817bc1a24510615347cb540bbc038f8"
+    },
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.5004748702049255,
+          0.058981411159038544,
+          0.08399999141693115
+        ],
+        "aabb_min": [
+          0.28850001096725464,
+          -0.05749278888106346,
+          -0.05880492180585861
+        ],
+        "area": 0.12755292812549224,
+        "centroid": [
+          0.378807389092432,
+          0.0002816779514411111,
+          0.0024948866058719724
+        ],
+        "digest": "969d3dc2e3b7385a2f6117b411abd479c751078e6e1e8c8d2ed9a0c8d2f407bc",
+        "triangles": 17724
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.712230928008704,
+        14.790083602201605,
+        19.279717984830558
+      ],
+      "normals": "smoothed",
+      "sha256": "ff5640b42b17f61af2069ea5757ed94a37aee6a0ad832949ef63459dbdcf0f52",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_4.dae",
+      "source_sha256": "c118c6f24d9c3fb877293a2e1d3b69c3099d87f49420987a8fcf26beb8673758"
+    },
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0769999623298645,
+          0.03249996155500412,
+          0.04852287843823433
+        ],
+        "aabb_min": [
+          -0.0559999905526638,
+          -0.03249996155500412,
+          -0.04829692095518112
+        ],
+        "area": 0.045361037532236456,
+        "centroid": [
+          0.009089734561352529,
+          -0.0013560122303978971,
+          0.00011302605404478282
+        ],
+        "digest": "f9952c16b930f2452523dce2e0325d6e4295eeaac0ae597917399ecd2ddff0bb",
+        "triangles": 11262
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.5524749258203085,
+        15.389559573171411,
+        20.953517895287348
+      ],
+      "normals": "smoothed",
+      "sha256": "83a675738080095d43e1f2f04c56692176b472ae7cc498695f9d8a3193eb7ce3",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_5.dae",
+      "source_sha256": "f83fa3f0b2f0c263ddeaa4d73797c8687c2290ab6108bb361b4c090b18fc0bd2"
+    },
+    "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0,
+          0.019999980926513672,
+          0.020093729719519615
+        ],
+        "aabb_min": [
+          -0.004999995231628418,
+          -0.019999980926513672,
+          -0.01988375000655651
+        ],
+        "area": 0.0029518660523415686,
+        "centroid": [
+          -0.002558536454209247,
+          5.415466925783283e-07,
+          0.00032086041729421233
+        ],
+        "digest": "d01b94e11913aed87007f1ae16a012cba3c5affa704305d25f14b9b33cbf5214",
+        "triangles": 960
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.3743005549456426,
+        14.601100184817337,
+        15.944887355837684
+      ],
+      "normals": "smoothed",
+      "sha256": "008850a3ecfc1ca8d6af9f0c022414d6f65b8e8d8e8c5b39297eb24dd5c42892",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb1200_support/meshes/irb1200_5_90/visual/link_6.dae",
+      "source_sha256": "36274b892ce9136c178c00da853d099c230f9787a208fbc0431e7e55b74edddd"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600/visual/base_link.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.27424299716949463,
+          1.1841700100808043e-17,
+          0.2572680115699768
+        ],
+        "aabb_min": [
+          -0.40097299218177795,
+          -0.21299999952316284,
+          -0.2572680115699768
+        ],
+        "area": 0.9013490919996888,
+        "centroid": [
+          -0.09124568593094902,
+          -0.08497828227555353,
+          0.0010126484817932484
+        ],
+        "digest": "213327b1f73a96b8c78fd9ded3fa5ed0cb3aac7809dbe76e833a0b03f052d5e8",
+        "triangles": 3594
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.5787387172303848,
+        13.84241503055731,
+        22.478605853459356
+      ],
+      "normals": "smoothed",
+      "sha256": "71ccae1313d737d4cbea6e74e323bc0b991c918e86a9325588941839ea5b0090",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600/visual/base_link.dae",
+      "source_sha256": "ff55d5b56e0c327903077c36ce9dd12a1faf6e79cc6a690ed5a5f2505aee96bf"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600/visual/link_1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.3574399948120117,
+          0.3415150046348572,
+          0.31949999928474426
+        ],
+        "aabb_min": [
+          -0.2640480101108551,
+          -0.210999995470047,
+          -0.2216390073299408
+        ],
+        "area": 1.425343745723634,
+        "centroid": [
+          0.07094364547981431,
+          0.100409449451082,
+          0.0196430774415259
+        ],
+        "digest": "8b79abf56f878ab9812ec8d4154a8aa7a482642061bcbc6763260c85c2e1f89c",
+        "triangles": 6680
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.626018480696785,
+        13.276172683075798,
+        24.206864547689143
+      ],
+      "normals": "smoothed",
+      "sha256": "c5df783be51fb46f6251d341d91b52a4cb23a192e9111d233c18c1db7a75a38d",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600/visual/link_1.dae",
+      "source_sha256": "0a4ccf53e883f8530a792a07b8770232e902a5786fdbd1d9c0852b669e3dda0d"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.14000000059604645,
+          0.13960899412631989,
+          -0.05549990013241768
+        ],
+        "aabb_min": [
+          -0.13991299271583557,
+          -1.1964999437332153,
+          -0.3127009868621826
+        ],
+        "area": 1.0471265814346093,
+        "centroid": [
+          0.0002843982185199338,
+          -0.49173447225762723,
+          -0.16952866939198888
+        ],
+        "digest": "12b65e03e5431ebae863963bdd25ca53a68f8ff3a0cfaf41bf4a30eb0df7f838",
+        "triangles": 5280
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.41005169660405455,
+        12.882725250949811,
+        20.59103428839109
+      ],
+      "normals": "smoothed",
+      "sha256": "59ac45898b68f848b4dc7a672ddeeaf89966871405b43c65120c5c9b8b830df4",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_2.dae",
+      "source_sha256": "e9810d2469a25e6820d0c01660d4d6d17ef275df5e6f3380baa1922aeb8b087b"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.35260000824928284,
+          0.14272800087928772,
+          0.24941399693489075
+        ],
+        "aabb_min": [
+          -0.18099400401115417,
+          -0.33169499039649963,
+          -0.14920000731945038
+        ],
+        "area": 1.0053429968593794,
+        "centroid": [
+          0.04962394399212965,
+          -0.11229341421195653,
+          0.03908102555456994
+        ],
+        "digest": "2c4aae74d402abcf1c5cce3382e7f06447df259eafe71aaa527bbdc9c4441660",
+        "triangles": 8134
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.7965315382939939,
+        13.288392028604179,
+        22.752685188499786
+      ],
+      "normals": "smoothed",
+      "sha256": "515e4296ba6a5dc0c0afc60a1a234b2c100a2ae801b295bc66c66ddfb069c2fe",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_3.dae",
+      "source_sha256": "b376d3aebb2f815a8a178e3f751133d5bb3af13b68e95f37f8c99e3a539d7164"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.3049999475479126,
+          0.08589506149291992,
+          0.08597666025161743
+        ],
+        "aabb_min": [
+          0.33000001311302185,
+          -0.08749998360872269,
+          -0.08482706546783447
+        ],
+        "area": 0.44860500851280893,
+        "centroid": [
+          0.8519855521696419,
+          0.0016080093232817415,
+          0.00035208819149570777
+        ],
+        "digest": "5e983936684654e7d32fe371401c10e53b9ea10fc2a23cd627fa168306eb29d9",
+        "triangles": 9997
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.854250866725088,
+        16.226913799302537,
+        28.023313758432145
+      ],
+      "normals": "smoothed",
+      "sha256": "d7f438d5898bea31a1f772691add971bb5ee7bc4a7b2cf9c9299c952bb3c109c",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_4.dae",
+      "source_sha256": "d812c2c03ce26679f25ce1dacf19c2645dede2bab44faa514f6db95f440b84c1"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05730000138282776,
+          0.05730000138282776,
+          0.020500000566244125
+        ],
+        "aabb_min": [
+          -0.057298898696899414,
+          -0.05731410160660744,
+          -0.020500000566244125
+        ],
+        "area": 0.03986577535829682,
+        "centroid": [
+          0.0010408377461175217,
+          -0.0011336144819675056,
+          4.017139758006619e-05
+        ],
+        "digest": "56d6caffa65bf30fb9e2066882735111c4f121dace1074f08e2d0d7649748f6c",
+        "triangles": 2046
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.6366978517441435,
+        13.558517568280557,
+        21.63843499638013
+      ],
+      "normals": "smoothed",
+      "sha256": "0287c5e9edb4fa802e994e28bcb7b614825dd77f71ad04d9c0fec6a53173e3f6",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_5.dae",
+      "source_sha256": "2c90cb6c81f08ca523f95633afc1e945a094b58a095dd11a2eff5b27a775169d"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          3.596640090108849e-05,
+          0.03150000050663948,
+          0.03147159889340401
+        ],
+        "aabb_min": [
+          -0.03399990126490593,
+          -0.03138649836182594,
+          -0.03147159889340401
+        ],
+        "area": 0.012706407878809245,
+        "centroid": [
+          -0.01079683554287387,
+          -0.0006287627469629601,
+          5.5707310551038736e-05
+        ],
+        "digest": "b8062c8c05b8ea3908aeb3e7a731e005998563e5a3d2f3043aed64ba40802369",
+        "triangles": 840
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.863416735753201,
+        15.918754214749674,
+        24.122045792680204
+      ],
+      "normals": "smoothed",
+      "sha256": "a443df22500c396d13bdc875e6c31d6275dd2318812d07a8c04b9b883a1df190",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_20_250/visual/link_6.dae",
+      "source_sha256": "90d4a822bb1aab38e38c8fa62abafd25d9c4e3ecff0b7778f3f470475a9551b9"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.14000000059604645,
+          0.13960899412631989,
+          -0.05549990013241768
+        ],
+        "aabb_min": [
+          -0.13991299271583557,
+          -1.1964999437332153,
+          -0.3127009868621826
+        ],
+        "area": 1.0471265814346093,
+        "centroid": [
+          0.0002843982185199338,
+          -0.49173447225762723,
+          -0.16952866939198888
+        ],
+        "digest": "12b65e03e5431ebae863963bdd25ca53a68f8ff3a0cfaf41bf4a30eb0df7f838",
+        "triangles": 5280
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.41005169660405455,
+        12.882725250949811,
+        20.59103428839109
+      ],
+      "normals": "smoothed",
+      "sha256": "59ac45898b68f848b4dc7a672ddeeaf89966871405b43c65120c5c9b8b830df4",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_2.dae",
+      "source_sha256": "ce74b228df0b72b7f8b1339fc75d0473e3a357d125da245171f9968d258ac38b"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.35260000824928284,
+          0.14272800087928772,
+          0.24941399693489075
+        ],
+        "aabb_min": [
+          -0.18099400401115417,
+          -0.33169499039649963,
+          -0.14920000731945038
+        ],
+        "area": 1.004764321132305,
+        "centroid": [
+          0.04947832012557372,
+          -0.11229383849477859,
+          0.03892983907230191
+        ],
+        "digest": "b526b25f5a39cd249132c26d96483f36e798c2e8ee9eabc03c2e3c10b368cf5d",
+        "triangles": 10129
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.5350293065600524,
+        14.780470838288053,
+        24.69551460001458
+      ],
+      "normals": "smoothed",
+      "sha256": "0a2f844f081a3ee083161cb55485a51271ca4c51821f3bcf6bfc65020d577971",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_3.dae",
+      "source_sha256": "238df1b199b4681b9d1a25ea2a5c60b1cc675b3c02f55b13e79d6fed569fec57"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.3707300424575806,
+          0.11699999868869781,
+          0.09775590151548386
+        ],
+        "aabb_min": [
+          0.33000001311302185,
+          -0.11100000143051147,
+          -0.0979984924197197
+        ],
+        "area": 0.63372179449573,
+        "centroid": [
+          0.9538428242145272,
+          -0.0008941478443190605,
+          -0.0013337120912571465
+        ],
+        "digest": "a2f62330503eb8e55ccf9e28f2e18e5f93c55ea29f6ed38aa1c16ec64356cb22",
+        "triangles": 7017
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.755265654153448,
+        14.997671485742533,
+        24.926387562814853
+      ],
+      "normals": "smoothed",
+      "sha256": "72348ea167323f1aaafd095df6d834cfdbf9e9186b86830a1d4b3614014ceaca",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_4.dae",
+      "source_sha256": "aaaf002025ada533ecf80af88d25c7be0eb4f60b8e818795e988da2498c68bd8"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07975739985704422,
+          0.07975000143051147,
+          0.06400000303983688
+        ],
+        "aabb_min": [
+          -0.07975839823484421,
+          -0.07975000143051147,
+          -0.06700000166893005
+        ],
+        "area": 0.10189399801728077,
+        "centroid": [
+          0.0008623289060623828,
+          -0.00046875859056734725,
+          -0.0025845540755824936
+        ],
+        "digest": "bd8ab26c070720884d15c0fe6e23cf604d1cd66cc1b079841b35825b34199882",
+        "triangles": 3546
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.82966172827828,
+        14.215168847607746,
+        20.72217168039257
+      ],
+      "normals": "smoothed",
+      "sha256": "6dc8100c5e28ac921d32686ae413b78b919d553decc8bbbc3cb356322c307d42",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_5.dae",
+      "source_sha256": "fc9a121077161696d5e7e6333e9e4024ee557740a3fb9cd0e5709d2841f3d38a"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          4.2915399234289e-08,
+          0.0625,
+          0.0625
+        ],
+        "aabb_min": [
+          -0.07000000029802322,
+          -0.0625,
+          -0.06250359863042831
+        ],
+        "area": 0.04386180626676828,
+        "centroid": [
+          -0.018688970115335202,
+          -5.972752514141925e-05,
+          0.0005425996977697477
+        ],
+        "digest": "85bc98dae5ac6d3d4dded78b824f0d90c21bc81cdbe07279d70d8a23a8e115cd",
+        "triangles": 2240
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.045738057039676,
+        13.081894967567541,
+        24.308927226805643
+      ],
+      "normals": "smoothed",
+      "sha256": "1fc91786c81567b737dc76b61dc4b1a1fdd33c50b61db9cc8d8b15262ddb68ac",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_40_255/visual/link_6.dae",
+      "source_sha256": "a96f22c7eb6b364439322656dca3dfbe438dbfd62c3db460e32b4e89aa89a05e"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.14000000059604645,
+          0.14000000059604645,
+          -0.05550000071525574
+        ],
+        "aabb_min": [
+          -0.14000000059604645,
+          -1.0015000104904175,
+          -0.311706006526947
+        ],
+        "area": 0.9172232662952726,
+        "centroid": [
+          0.00036843284397799385,
+          -0.40050861000906823,
+          -0.16886424498440364
+        ],
+        "digest": "88e7ae64fdae09a277d31eba05367845dfb9854bb1de069e3012e5d37a7cd7b4",
+        "triangles": 12288
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.5453039014774665,
+        9.320205312341349,
+        19.237483119424397
+      ],
+      "normals": "smoothed",
+      "sha256": "362d12348fcd99fe86ffa0e665c82c4b83fc6858c66bccbe5ae1ed4a740da589",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_2.dae",
+      "source_sha256": "0789c24c187c266b862b8e117507dd680889054b68fbcb7acd474f067107f14a"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_3.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.35260000824928284,
+          0.14268100261688232,
+          0.24941499531269073
+        ],
+        "aabb_min": [
+          -0.18099799752235413,
+          -0.3319860100746155,
+          -0.14920000731945038
+        ],
+        "area": 1.0099241895813154,
+        "centroid": [
+          0.04938092024639464,
+          -0.11204073969378738,
+          0.038397184774430236
+        ],
+        "digest": "3b459a43c585d1143111283a4c22a9133eb247c1e7aa7a9c87404d433bb6dfbd",
+        "triangles": 12385
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.6762756704531268,
+        10.002669374973353,
+        21.31206183811642
+      ],
+      "normals": "smoothed",
+      "sha256": "c153631e84c8f49654c78a0f0a5c465e2895d2bdd9877ff7b166dd60a88f3e16",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_3.dae",
+      "source_sha256": "9b7ad82f76c2328fa183560a1159e7c736d9a5a75bb9e6f36260ed5f3b345c4c"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_4.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.0621700286865234,
+          0.09799420088529587,
+          0.11699999868869781
+        ],
+        "aabb_min": [
+          0.33149999380111694,
+          -0.0979887992143631,
+          -0.11100500077009201
+        ],
+        "area": 0.5305595607994154,
+        "centroid": [
+          0.7641237822430861,
+          0.0015495487140111724,
+          -0.0011603249378303166
+        ],
+        "digest": "28e5b4e1fd4fd1966ccc0e115d9f90512b87e05c8df1bd619e39912f46d3ce81",
+        "triangles": 11969
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.826033937116705,
+        11.648328545139096,
+        22.274767853401872
+      ],
+      "normals": "smoothed",
+      "sha256": "4532d7361304a5e50b355052ec0e6307fc657a07d5832eb9d8a6b7e19990a4cf",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_4.dae",
+      "source_sha256": "138cfe83480b161961eeb131c70b7cd5240a40ef583596961b0e2e6cfa41eb03"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_5.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07975009828805923,
+          0.07975000143051147,
+          0.06400000303983688
+        ],
+        "aabb_min": [
+          -0.07974989712238312,
+          -0.07975000143051147,
+          -0.06700000166893005
+        ],
+        "area": 0.10218103012093169,
+        "centroid": [
+          0.0008739863940134916,
+          -0.00047266898978695924,
+          -0.0025821346656318745
+        ],
+        "digest": "977818eeb9be79669f7235e91f1235843765493597f1ffaacac51f0ed42e913e",
+        "triangles": 8467
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.7433502571959405,
+        7.375154037392029,
+        11.506833684221577
+      ],
+      "normals": "smoothed",
+      "sha256": "1524c317eeadd7f4befd7755333bdd5cafe566c0bc00b908d355b48449e537ed",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_5.dae",
+      "source_sha256": "7c3744c1b4df27f434d8864c5e94b6f9d909e592ec538f32f46dcb78826da65d"
+    },
+    "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_6.glb": {
+      "geometry": {
+        "aabb_max": [
+          1.7233199400834565e-07,
+          0.062477901577949524,
+          0.0625
+        ],
+        "aabb_min": [
+          -0.07000000029802322,
+          -0.062477901577949524,
+          -0.0625
+        ],
+        "area": 0.044012133291872826,
+        "centroid": [
+          -0.01865734071539522,
+          -0.0002632423960338919,
+          0.0004207351416905303
+        ],
+        "digest": "7c80e29a7c1261159fe43f8256fd5afd950a4b378e52cfdf8dbfdf3b2c146aee",
+        "triangles": 4812
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.737819959360191,
+        12.241741325754077,
+        25.40821299435378
+      ],
+      "normals": "smoothed",
+      "sha256": "4083a45025cdfeba2552f7cc8dee7b5de4d06d17880d9b55b2b660190da04747",
+      "smooth_angle": 30.0,
+      "source": "robot_specific_config/abb_irb4600_support/meshes/irb4600_60_205/visual/link_6.dae",
+      "source_sha256": "a66902886f97faace9bf9e82ca08fe7701888e3263f4a6bd0f1336be99374a2a"
+    }
+  },
+  "schema": 2
+}
