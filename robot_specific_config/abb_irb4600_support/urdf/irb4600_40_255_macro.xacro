@@ -13,7 +13,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600/visual/base_link.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600/visual/base_link.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
@@ -27,7 +27,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600/visual/link_1.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600/visual/link_1.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
@@ -41,7 +41,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_2.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_2.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
@@ -55,7 +55,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_3.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_3.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
@@ -69,7 +69,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_4.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_4.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
@@ -83,7 +83,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_5.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_5.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
@@ -97,7 +97,7 @@
       </collision>
       <visual name="visual">
         <geometry>
-          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_6.dae"/>
+          <mesh filename="package://abb_irb4600_support/meshes/irb4600_40_255/visual/link_6.glb"/>
         </geometry>
         <xacro:material_abb_graphite_white/>
       </visual>
